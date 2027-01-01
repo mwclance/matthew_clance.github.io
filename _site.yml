@@ -11,7 +11,7 @@ navbar:
     icon: fa-file-pdf-o
     href: Clance.CV.pdf
   - text: "UP Economics"
-    href: https://www.up.ac.za/economics/article/39728/staff
+    href: https://www.up.ac.za/economics/economics-staff
   - text: "Research"
     href: research.html
   - text: "Teaching"
