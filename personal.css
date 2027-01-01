@@ -21,13 +21,17 @@ a:hover {
   margin-bottom: 0.75em;
 }
 
-/* Adjusting padding to counteract theme's negative top margin */
+/* Space above each section. R Markdown gives headings a top padding and an equal
+   negative top margin (menu bar height), so do not override either on the heading. */
+.section {
+  margin-top: 2em;
+}
+
 .section h1,
 .section h2, 
 .section h3, 
 .section h4, 
 .section h5 { 
-  padding-top: 2em !important; /* Adds padding to counteract negative margins */
   margin-bottom: 0.75em;
   margin-left: 0em !important;
 }

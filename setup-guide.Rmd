@@ -8,7 +8,7 @@ output:
 
 # Preparation for R and RStudio Installation
 
-- Visit the [CRAN website](http://lib.stat.cmu.edu/R/CRAN/) and download the version for your operating system.
+- Visit the [CRAN website](https://cran.r-project.org/) and download the version for your operating system.
 
 - There are three options, but the instructions below focus on **Windows**:
   - Download R for Linux (Debian, Fedora/Redhat, Ubuntu)
