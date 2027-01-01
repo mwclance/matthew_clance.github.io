@@ -21,12 +21,6 @@ output: html_document
 - [ORCID](https://orcid.org/0000-0002-9280-7324)
 - [WOS](https://www.webofscience.com/wos/author/record/1802162)
 
-## Forthcoming
-
-- Chingwere, F., Clance, M., Nicholls, N., Nsabimana, A., and Yitbarek, E. (forthcoming). "Tax Incentives and Reported Charitable Giving: Evidence from South Africa." *International Tax and Public Finance*.
-  - Earlier version: "Donations and tax incentives: Evidence from South Africa." WIDER Working Paper wp-2024-72, UNU-WIDER. [https://ideas.repec.org/p/unu/wpaper/wp-2024-72.html](https://ideas.repec.org/p/unu/wpaper/wp-2024-72.html)
-- Pleace, M., Clance, M., and Nicholls, N. (forthcoming). "The Gender Pay Gap in South Africa: Insights from Administrative Tax Data." *Feminist Economics*.
-
 ## Working Papers
 
 - Clance, M., Nicholls, N., Pleace, M., and Yitbarek, E. (2025). "Appointment of Directors in South Africa: An Administrative Data Perspective." STEG Working Paper WP126, Structural Transformation and Economic Growth (CEPR). [https://steg.cepr.org/publications/appointment-directors-south-africa-administrative-data-perspective](https://steg.cepr.org/publications/appointment-directors-south-africa-administrative-data-perspective)
@@ -40,6 +34,10 @@ output: html_document
 - **APPMLHDFE (R):** R implementation of the Stata module. Code: [https://github.com/mwclance/APPMLHDFE](https://github.com/mwclance/APPMLHDFE); documentation: [https://mwclance.github.io/APPMLHDFE/](https://mwclance.github.io/APPMLHDFE/)
 
 ## Selected Publications {.sp-section}
+
+- **Pleace, M., Clance, M., and Nicholls, N. (2026).** The gender pay gap in South Africa: Insights from administrative tax data. *Feminist Economics*, 32(4), 377–414. [https://doi.org/10.1080/13545701.2026.2689751](https://doi.org/10.1080/13545701.2026.2689751)
+
+- **Chingwere, F., Clance, M., Nicholls, N., Nsabimana, A., and Yitbarek, E. (2026).** Tax incentives and reported charitable giving: Evidence from South Africa. *International Tax and Public Finance*. [https://doi.org/10.1007/s10797-026-10003-7](https://doi.org/10.1007/s10797-026-10003-7)
 
 - **Chisadza, C., Clance, M., Nicholls, N., and Zawaira, T. (2026).** Public transport, sexual harassment, and social norms: some evidence from South Africa. *Travel Behaviour and Society*, 45, 101315. [https://doi.org/10.1016/j.tbs.2026.101315](https://doi.org/10.1016/j.tbs.2026.101315)
 
@@ -62,4 +60,5 @@ output: html_document
 ## Policy Briefs and Reports
 
 - Clance, M., Nicholls, N., Pleace, M., and Yitbarek, E. (2025). "Moving Beyond Compliance: New Insights into Gender Diversity on South African Corporate Boards." STEG Policy Brief, Structural Transformation and Economic Growth (CEPR). [https://steg.cepr.org/publications/moving-beyond-compliance-new-insights-gender-diversity-south-african-corporate-boards](https://steg.cepr.org/publications/moving-beyond-compliance-new-insights-gender-diversity-south-african-corporate-boards)
+- Chisadza, C., Clance, M., Nicholls, N., and Zawaira, T. (2025). "Public Transport, Sexual Harassment, and Social Norms: Some Evidence from South Africa." ERSA Policy Brief, Economic Research Southern Africa (ERSA Cities Project).
 - Oppenheim, B., Zimmerman, A., Clance, M., et al. (2023). "Cross-national evidence on the impact of health service delivery on institutional trust." Background analysis for Panel 9 (Supplementary Appendix, section R) of "The Lancet Commission on peaceful societies through health equity and gender equality," *The Lancet*. [https://doi.org/10.1016/S0140-6736(23)01348-X](https://doi.org/10.1016/S0140-6736(23)01348-X)
